@@ -154,6 +154,8 @@ El programa puede llegar a tener un error persistente en la opción a) Upload fr
 ## Busqueda sin resultados
 ![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/5f0fd669-cf06-4671-a186-456859ea1126)
 
-
+# Historial de algunos Commits
+Esta es una fracción del historial de commits, donde se pueden ver algunas dificultades que tuve al momento de organizar mi proyecto, siendo honesto, no pude hacer el desplegable del JavaDoc y no logré encontrar una solución después de investigar mucho, a pesar de eso, el JavaDoc está creado dentro de los directorios del proyecto.
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/2fb2622b-4b1f-4729-9795-95511981bd0d)
 
 
