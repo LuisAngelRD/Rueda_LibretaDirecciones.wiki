@@ -119,3 +119,41 @@ El programa no guarda los registros de las entradas ingresadas, será necesario 
 El programa puede llegar a tener un error persistente en la opción a) Upload from a file, en caso de que el archivo txt no se encuentre en la ruta correcta para su lectura y obtención de datos.
 
 
+# Programa ejecutando
+# Evidencia D1
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/7ec9a11d-b6ff-4fe1-a54c-77168bc70bd0)
+
+## Opción a)
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/efee22dc-738e-450c-abea-507452432f8f)
+
+## Contenido
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/887957fa-af43-43ae-a621-ae0dd64179ed)
+
+## Despliegue de contenido
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/95345080-01b0-4fe2-91e8-bb126abf93d4)
+
+# Evidencia D2
+
+## Nuevo entry
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/903a7c83-109a-4e56-a47d-5ab33227a305)
+
+## Despliegue con los anteriores
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/c3cb5919-ad90-42bc-bc9e-66d74a4ca68f)
+
+# Evidencia D3
+## Eliminando entrada
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/381302c8-2a16-4b69-8ef6-dc348aecaf13)
+
+## Despliegue después de la eliminación
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/05f57fb7-15e1-43d2-8e2a-ec199412daef)
+
+# Evidencia D4
+## Busqueda exitosa
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/8cbf2534-36ea-446a-af5f-e5991644f3c3)
+
+## Busqueda sin resultados
+![image](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/5f0fd669-cf06-4671-a186-456859ea1126)
+
+
+
+
