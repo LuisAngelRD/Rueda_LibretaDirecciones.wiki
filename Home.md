@@ -1,7 +1,14 @@
 # AddressBook Wiki
 
 ## Descripción
-Este proyecto está destinado a crear una libreta de direcciones, en donde se despliega un menú interactivo para poder elegir entre varias opciones disponibles, el usuario deberá indicarle las acciones al programa para poder darle seguimiento a las funciones, donde el programa desplegará los registros de manera ordenada separada por los campos proporcionados.
+Este proyecto está destinado a crear una libreta de direcciones, en donde se despliega un menú interactivo para poder elegir entre varias opciones disponibles, el usuario deberá indicarle las acciones al programa para poder darle seguimiento a las funciones, donde el programa desplegará los registros de manera ordenada separada por los campos proporcionados. El proyecto fue realizado tomando un enfoque personal con lo que respecta a las muestras ejemplares dadas en la asignación, manteniendo las funciones esperadas pero con un diseño de la consola ligeramente diferente, así como también de realizó la respectiva modificación al diagrama UML de clases para que fuera acorde a mi proyecto.
+
+## Estado del sistema
+Se ha probado múltiples veces, todas las funciones esenciales pedidas se cumplen al pie de la letra, la única función que no está agregada es la del guardado de direcciones permanente, ya que fue una petición opcional.
+
+## Limitaciones
+El programa no guarda los registros de las entradas ingresadas, será necesario volver a ingresar registros de entradas en las futuras ejecuciones para poder usar el AddressBook satisfactoriamente.
+El programa puede llegar a tener un error persistente en la opción a) Upload from a file, en caso de que el archivo txt no se encuentre en la ruta correcta para su lectura y obtención de datos.
 
 # Diagrama de clases UML
 ![AddressBook](https://github.com/LuisAngelRD/Rueda_LibretaDirecciones/assets/163966681/50314b64-0e1f-46c2-bb02-f5b2d56d8de2)
@@ -113,11 +120,6 @@ El usuario indica que se desea mostrar un listado de todas las direcciones del A
 
 ## Opción f)
 El usuario indica que se desea finalizar el proceso de ejecución del programa. Al momento de ser digitada la entrada con la letra f, el programa se detendrá exitosamente. Es importante recordar que al momento de realizar esta acción, el AddressBook no guarda permanentemente ninguna dirección, siendo necesario volver a cargar o ingresar manualmente direcciones en futuras ejecuciones del programa.
-
-## Limitaciones
-El programa no guarda los registros de las entradas ingresadas, será necesario volver a ingresar registros de entradas en las futuras ejecuciones para poder usar el AddressBook satisfactoriamente.
-El programa puede llegar a tener un error persistente en la opción a) Upload from a file, en caso de que el archivo txt no se encuentre en la ruta correcta para su lectura y obtención de datos.
-
 
 # Programa ejecutando
 # Evidencia D1
